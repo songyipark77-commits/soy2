@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>도쿄 가족여행 2026.12.12–15</title>
+<meta name="claude:search" content="도쿄 3박 4일 가족여행 일정표. 날짜별 탭에서 시간대별 이동 경로, 날씨 예보, 구글지도 링크를 볼 수 있는 여행 플래너 앱. 눈에 띄는 카드 타임라인 디자인.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#faf7f2;--card:#fff;--tx:#2b2a28;--mut:#6f6a62;--ac:#d9534f;--ln:#e6dfd3;--chip:#fdecea}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1a18;--card:#262421;--tx:#f0ece4;--mut:#a39d92;--ac:#ff7a73;--ln:#3a3631;--chip:#3b2523;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1a18;--card:#262421;--tx:#f0ece4;--mut:#a39d92;--ac:#ff7a73;--ln:#3a3631;--chip:#3b2523;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;max-width:640px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:4px 0}
+.sub{color:var(--mut);font-size:13px;margin-bottom:12px}
+.tabs{display:flex;gap:6px;overflow-x:auto;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0;z-index:5}
+.tabs button{flex:1;min-width:76px;border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:12px;padding:8px 4px;font:inherit;font-size:13px;cursor:pointer}
+.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.wx{background:var(--chip);border-radius:12px;padding:10px 12px;margin:10px 0;font-size:14px}
+.wx b{color:var(--ac)}
+.it{display:flex;gap:10px;margin:0 0 10px}
+.tm{width:48px;flex:none;font-weight:700;color:var(--ac);font-size:14px;padding-top:12px}
+.cd{flex:1;background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:10px 12px}
+.cd h3{margin:0 0 2px;font-size:15px}
+.cd p{margin:2px 0;color:var(--mut);font-size:13.5px}
+.mv{font-size:13px;color:var(--mut);margin:0 0 10px 58px}
+.mv:before{content:"↓ ";color:var(--ac)}
+a.map{display:inline-block;margin-top:6px;margin-right:6px;font-size:13px;color:var(--ac);text-decoration:none;border:1px solid var(--ac);border-radius:999px;padding:2px 10px}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+</style>
+</head>
+<body>
+<h1>🗼 도쿄 가족여행</h1>
+<div class="sub">2026.12.12(토)–12.15(화) · 3박 4일 · 가족 3인(아이 만 4세)</div>
+<div class="tabs" id="tabs"></div>
+<div id="out"></div>
+<p class="note">※ 택시 요금은 도쿄 23구 기준 어림값이에요(기본 500엔, 교통상황·심야 할증에 따라 변동). 항공 시간은 예약 확인서 기준으로 확인해 주세요. 날씨는 12/10 기준 예보라 변동될 수 있어요. 지도 버튼은 구글지도로 연결됩니다.</p>
+<script>
+var M=function(q){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q)};
+var D=[
+{n:"1일차",d:"12/12 토",wx:"☁️ 흐림 9~14°C · 강수확률 40%",tip:"비교적 포근한 날. 저녁 일루미네이션 때 아이 장갑·핫팩 챙기기. 식당 이동은 택시, 일루미네이션은 식당 근처에서 도보로.",
+it:[
+["14:25","하네다 공항 도착","NH864 김포→하네다 T2. 입국·수하물까지 약 1시간 예상 (15:30경 공항 출발).","羽田空港 第2ターミナル","케이큐 공항선(아사쿠사선 직통) → 히가시긴자역 약 35분(약 600엔 안팎) → 택시 5분(약 800~1,000엔) 또는 도보 약 8분. 처음부터 택시면 약 30~40분, 6,500~8,000엔(고속도로 포함)"],
+["16:15","미츠이 가든 호텔 긴자 츠키지 체크인","짐 풀고 휴식, 아이 간식 타임. 저녁 외출 전 화장실·방한 챙기기.","三井ガーデンホテル銀座築地","17:30 택시 출발 → 미드타운 야에스까지 약 10분 (약 1,300~1,800엔)"],
+["17:40","택시로 식당 근처 도착","식당 앞 택시 하차. 예약(18:30)까지 시간이 남으면 아래 ‘식사 전’ 산책, 빠듯하면 ‘식사 후’로 미루세요.","東京ミッドタウン八重洲","도쿄역 구내를 통해 도보"],
+["17:45","(선택·식사 전) 일루미네이션 산책","도쿄역 마루노우치 쪽 나카도리와 역사 앞을 도보로 짧게 (왕복 약 30분). 18:15에는 식당으로 돌아오기.","丸の内仲通り","도쿄역 구내를 지나 도보 약 15분 → 식당"],
+["18:30","저녁: 스미야키 우나후지 미드타운 야에스점","예약 18:30. 도쿄역 야에스 쪽이라 일루미네이션과 가까워요.","Sumiyaki Unafuji Tokyo Midtown Yaesu","식사 후 아이 컨디션 보고 결정"],
+["19:45","(선택·식사 후) 일루미네이션 산책","식사 전에 못 봤다면 도보로 나카도리와 도쿄역 마루노우치 역사를 20분 정도 구경. 피곤하면 생략.","東京駅 丸の内駅舎","도쿄역 앞에서 택시 약 10분 → 숙소 (약 1,300~1,800엔)"],
+["20:30","숙소 복귀 · 휴식","내일 아침 일찍 시작하니 일찍 취침.","三井ガーデンホテル銀座築地",""]
+]},
+{n:"2일차",d:"12/13 일",wx:"☁️ 흐림 7~8°C · 강수확률 40% · 이번 여행 중 가장 쌀쌀",tip:"쌀쌀한 날이고, 시나모롤 카페 대기 줄은 야외일 수 있어요. 아이 패딩·모자·장갑·핫팩 필수. 팀랩 보더리스는 9:00 또는 9:30 시간 지정 예약이 필요해요.",
+it:[
+["07:30","호텔 조식","든든히 먹고 08:20쯤 출발. 팀랩 입장 전 아이 화장실 먼저.","三井ガーデンホテル銀座築地","히비야선 츠키지 → 가미야초 직통 약 13분 (아자부다이힐스와 바로 연결)"],
+["08:50","아자부다이힐스 도착","입장 전 화장실·정리. 아이 손을 꼭 잡고 이동.","麻布台ヒルズ","같은 단지 안"],
+["09:00","팀랩 보더리스 (9:00 또는 9:30 입장)","몰입형 디지털 아트 체험. 어두운 공간이 많으니 이동하기 편한 신발로. 약 2시간.","teamLab Borderless Azabudai Hills","같은 단지 안"],
+["11:30","아자부다이힐스 산책 · 카페 · 점심","건물 사이 광장과 크리스마스 장식을 구경해요. 앉아서 쉬고 싶으면 카페를 추가하고, 점심은 단지 안 마켓·식당가에서.","麻布台ヒルズ ガーデンプラザ","12:45 택시 약 5분(약 700~900엔) → 시바공원 (또는 도보 약 15분)"],
+["12:45","시바공원으로 이동","도쿄타워 전망대는 생략하고 공원으로. 택시 이동이 편해요.","芝公園","택시 하차 후 바로 놀이터"],
+["13:00","시바공원 18호지 · 노비노비 광장","아이 놀이터 타임 20~40분. 도쿄타워가 보이는 공원에서 자유롭게 놀아요. 7~8°C라 장갑·핫팩 챙기고, 놀이 후 간식·화장실 정리.","芝公園 のびのび広場","14:45 도보 약 10분 → 가미야초역 → 히비야선 가스미가세키 → 마루노우치선 신주쿠산초메 (약 30분)"],
+["15:30","마루이 아넥스 구경","카페 줄서기 전에 층별 캐릭터·굿즈 구경 (층 구성은 현장 확인). 아이 화장실·간식 정리.","新宿マルイ アネックス","같은 건물 1층 카페 입구"],
+["16:00","시나모롤 카페 웨이팅 · 입장","예약 불가·현장 대기. 오후 4시대는 평소 30분 안팎 대기 후기가 있지만 일요일은 더 길 수 있어요. 시간 제한은 현장 확인.","シナモロールカフェ 新宿マルイ アネックス店","마루노우치선 신주쿠산초메 → 긴자 → 히비야선 츠키지 (약 30분)"],
+["17:30","저녁: 미정","카페 식사로 대신하거나 신주쿠/숙소 근처에서 가볍게. 아직 정해지지 않았어요.","",""],
+["18:30","숙소 복귀 · 휴식","일찍 취침 준비.","三井ガーデンホテル銀座築地",""]
+]},
+{n:"3일차",d:"12/14 월",wx:"🌧️ 비 7~12°C · 강수확률 60% (약 15mm)",tip:"비 오는 날은 숙소 근처에서 여유롭게. 아이 레인커버·우산 필수. 짐은 체크아웃 후 프런트에 맡기고 움직여요.",
+it:[
+["07:30","호텔 조식 · 객실 휴식","비 오는 아침은 느긋하게 쉬면서 짐 정리. 체크아웃 시간(보통 11:00) 전에 정리 끝내기.","三井ガーデンホテル銀座築地",""],
+["10:30","체크아웃 · 짐 프런트 보관","큰 짐은 프런트에 맡기고 가벼운 가방만 들고 이동.","三井ガーデンホテル銀座築地","히비야선 츠키지 → 긴자 (약 3분)"],
+["11:00","긴자 하쿠힌칸 토이파크","8층 장난감 백화점. 비 오는 날 아이가 마음껏 구경해요. (오픈 시간은 현장 확인)","銀座博品館TOY PARK","같은 건물/도보 이동"],
+["12:15","점심: 긴자","긴자 미츠코시 식당가 등 실내에서 아이 메뉴 있는 곳으로.","銀座三越 レストラン","히비야선 긴자 → 츠키지 (약 3분) → 도보 5분"],
+["13:15","호텔에서 짐 찾기","","三井ガーデンホテル銀座築地","택시 약 10분(약 1,100~1,500엔, 짐 때문에 편하게) → 신바시역"],
+["13:45","신바시에서 유리카모메 탑승","비에 젖지 않게 우산·짐 주의. 창가에서 레인보우 브리지 구경.","新橋駅","유리카모메 → 다이바역 (약 20분) → 도보 3분"],
+["14:45","힐튼 도쿄 오다이바 짐 보관","체크인은 보통 15:00부터지만 짐만 먼저 맡기고 이동.","ヒルトン東京お台場","도보 약 5분 (지붕 연결 구간 많음)"],
+["15:00","레고랜드 디스커버리 센터","비 오는 날 실내 체험형으로 딱. 약 1시간 45분. 운영·마지막 입장 시간은 미리 확인하고 온라인 예매 추천.","レゴランド・ディスカバリー・センター東京","도보 약 5분 → 호텔"],
+["17:00","힐튼 체크인","뷔페 전에 짐 찾고 객실에서 잠깐 숨 돌리기.","ヒルトン東京お台場","엘리베이터 → 레스토랑"],
+["17:30","저녁: 힐튼 오다이바 호텔 뷔페 (예약)","17:30 예약. 호텔 안이라 비 걱정 없이 이동 끝.","ヒルトン東京お台場 ビュッフェ","식사 후 도보 약 5분 → 데크스 도쿄비치 3층"],
+["18:45","오다이바 일루미네이션 구경","데크스 3층 시사이드 덱의 “오다이바 일루미네이션 YAKEI”. 레인보우 브리지 야경이 같이 보여요. 비 오면 우산 쓰고 15~20분만 짧게.","お台場イルミネーション YAKEI デックス東京ビーチ シーサイドデッキ","도보 약 5분 → 호텔"],
+["19:30","객실 복귀 · 취침 준비","일찍 마무리.","ヒルトン東京お台場",""]
+]},
+{n:"4일차",d:"12/15 화",wx:"☀️ 맑음 3~10°C · 강수확률 20% · 아침 매우 추움",tip:"NH865 15:55 출발. 힐튼 오다이바 → 하네다 리무진 12:25발(제2터미널 약 12:50 도착)을 추천해요. 아침 기온 3°C라 따뜻하게.",
+it:[
+["07:30","호텔 조식","",  "ヒルトン東京お台場","도보 약 5분"],
+["08:45","오다이바 해변공원 산책","맑은 날 자유의 여신상·레인보우 브리지 사진. 추우니 30분만.","お台場海浜公園","도보 약 10분"],
+["10:00","데크스 도쿄비치 구경","캐릭터샵·간식 구경하며 여유롭게. 기념품은 여기서 미리 사두면 편해요.","デックス東京ビーチ","도보 약 5분 → 호텔"],
+["11:40","체크아웃 · 짐 챙기기","리무진 탑승 장소는 호텔 앞. 리무진은 예약제라 미리 좌석을 잡아두세요.","ヒルトン東京お台場",""],
+["12:25","공항 리무진 (힐튼 오다이바 → 하네다)","12:25 출발, 제2터미널(ANA) 약 12:50 도착. 요금 약 800~1,000엔(아이 반값). 놓치면 다음 편은 13:50이라 11:25편도 대안.","ヒルトン東京お台場","제2터미널 도착 후 체크인 · 점심"],
+["13:00","공항 점심 · 전망 데크","체크인 후 시간이 남으면 T2 5층 전망 데크에서 비행기 구경.","羽田空港 第2ターミナル 展望デッキ","보안검색은 늦어도 14:30 전에"],
+["15:55","NH865 하네다 출발","","羽田空港 第2ターミナル",""]
+]}
+];
+var tabs=document.getElementById("tabs"),out=document.getElementById("out");
+function show(i){
+ [].forEach.call(tabs.children,function(b,k){b.className=k==i?"on":""});
+ var d=D[i],h='<div class="wx"><b>'+d.d+'</b> · '+d.wx+'<br>'+d.tip+'</div>';
+ d.it.forEach(function(x){
+  if(x[1]===""&&x[0]===""){return}
+  var title=x[1],isMove=(x[1]==="");
+  if(isMove){h+='<div class="mv">'+x[4]+'</div>';return}
+  h+='<div class="it"><div class="tm">'+x[0]+'</div><div class="cd"><h3>'+title+'</h3>'+(x[2]?'<p>'+x[2]+'</p>':'')+(x[3]?'<a class="map" target="_blank" rel="noopener" href="'+M(x[3])+'">📍 구글지도</a>':'')+'</div></div>';
+  if(x[4])h+='<div class="mv">'+x[4]+'</div>';
+ });
+ out.innerHTML=h;window.scrollTo(0,0);
+}
+D.forEach(function(d,i){var b=document.createElement("button");b.innerHTML=d.n+'<br><small>'+d.d+'</small>';b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+</script>
+</body>
+</html>
